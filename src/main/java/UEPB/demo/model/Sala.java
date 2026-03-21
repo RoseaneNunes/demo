@@ -14,6 +14,7 @@ public class Sala {
     private Integer capacidade;
     private String statusSala;
     private String tipo;
+
  
    
     public void setStatusSala(String Status) {

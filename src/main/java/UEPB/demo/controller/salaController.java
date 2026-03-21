@@ -24,4 +24,6 @@ public class salaController {
         List <Sala> salas= sala.listarSalas(); 
         return ResponseEntity.ok(salas);
     }
+
+    
 }

@@ -11,6 +11,7 @@ public class UsuarioServices {
     @Autowired
     private usuarioRepository usuario;
 
+
     public String Logar(String matricula, String senha){
         return usuario.findByMatricula(matricula).map(usuarioEncontrado -> {
             if(usuarioEncontrado.getSenha().equals(senha)){
@@ -20,4 +21,6 @@ public class UsuarioServices {
         })
         .orElse("Usuário não existe");
     }
+
+
 }

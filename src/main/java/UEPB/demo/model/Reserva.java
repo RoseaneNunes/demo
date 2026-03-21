@@ -39,6 +39,19 @@ public class Reserva {
     public Sala getSalaReservada() {
         return sala;
     }
+
+    public Reserva() {
+    }
+
+    public Reserva(LocalDateTime horaInicio, LocalDateTime horaFinal, Usuario usuario, Sala sala) {
+        this.horaInicio = horaInicio;
+        this.horaFinal = horaFinal;
+        this.usuario = usuario;
+        this.sala = sala;
+    }
+  
+    
+
 }
 
 
